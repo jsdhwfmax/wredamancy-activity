@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Australia/Sydney",
-  "updatedAt": "2026-11-29T00:29:58.808Z",
+  "updatedAt": "2026-11-29T22:03:42.244Z",
   "source": {
     "label": "本机 Codex 会话记录",
     "includesCachedInput": true,
@@ -9,27 +9,27 @@
     "accountWide": false
   },
   "coverage": {
-    "from": "2026-10-31",
-    "to": "2026-11-29",
+    "from": "2026-11-01",
+    "to": "2026-11-30",
     "firstObservedEvent": "2026-08-30T23:13:32.200Z",
-    "lastObservedEvent": "2026-11-29T00:29:54.943Z",
+    "lastObservedEvent": "2026-11-29T22:03:33.204Z",
     "currentDayPartial": true,
     "scope": "本机保留的 Codex 活跃与归档会话；含子代理及缓存输入，不代表账号全量、账单或其他 AI 工具。",
     "method": "累计计数增量；相同累计值忽略；精确事件指纹去重；首条与重置仅计 last_token_usage。",
-    "tokenEvents": 131482,
+    "tokenEvents": 131974,
     "duplicateEvents": 1,
-    "repeatedCounters": 6772,
+    "repeatedCounters": 6773,
     "counterResets": 36,
     "initialUnattributedTokens": 0,
     "historicalInitialUnattributedTokens": 188336847,
-    "lastSnapshotInconsistentEvents": 1390,
-    "inconsistentLastWithRepeatedTotal": 1348,
+    "lastSnapshotInconsistentEvents": 1391,
+    "inconsistentLastWithRepeatedTotal": 1349,
     "unresolvedResetEvents": 0,
     "deltaMismatchEvents": 0,
     "invalidEvents": 0,
-    "futureEvents": 23,
-    "sourceFiles": 890,
-    "readFiles": 890,
+    "futureEvents": 4,
+    "sourceFiles": 895,
+    "readFiles": 895,
     "failedFiles": 0,
     "malformedTokenLines": 0,
     "invalidTokenEvents": 0,
@@ -37,15 +37,6 @@
     "completeWithinRetainedFiles": true
   },
   "days": [
-    {
-      "date": "2026-10-31",
-      "input": 647796772,
-      "cachedInput": 637049856,
-      "output": 1567312,
-      "total": 649364084,
-      "observedEvents": 3527,
-      "recorded": true
-    },
     {
       "date": "2026-11-01",
       "input": 131653505,
@@ -300,11 +291,20 @@
     },
     {
       "date": "2026-11-29",
-      "input": 2382635,
-      "cachedInput": 1412992,
-      "output": 1952,
-      "total": 2384587,
-      "observedEvents": 9,
+      "input": 144604763,
+      "cachedInput": 140692224,
+      "output": 171252,
+      "total": 144776015,
+      "observedEvents": 517,
+      "recorded": true
+    },
+    {
+      "date": "2026-11-30",
+      "input": 239881,
+      "cachedInput": 13440,
+      "output": 104,
+      "total": 239985,
+      "observedEvents": 1,
       "recorded": true
     }
   ]
