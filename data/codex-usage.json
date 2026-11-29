@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Australia/Sydney",
-  "updatedAt": "2026-11-28T01:54:57.953Z",
+  "updatedAt": "2026-11-29T00:29:58.808Z",
   "source": {
     "label": "本机 Codex 会话记录",
     "includesCachedInput": true,
@@ -9,43 +9,34 @@
     "accountWide": false
   },
   "coverage": {
-    "from": "2026-10-30",
-    "to": "2026-11-28",
+    "from": "2026-10-31",
+    "to": "2026-11-29",
     "firstObservedEvent": "2026-08-30T23:13:32.200Z",
-    "lastObservedEvent": "2026-11-28T01:54:55.656Z",
+    "lastObservedEvent": "2026-11-29T00:29:54.943Z",
     "currentDayPartial": true,
     "scope": "本机保留的 Codex 活跃与归档会话；含子代理及缓存输入，不代表账号全量、账单或其他 AI 工具。",
     "method": "累计计数增量；相同累计值忽略；精确事件指纹去重；首条与重置仅计 last_token_usage。",
-    "tokenEvents": 130787,
+    "tokenEvents": 131482,
     "duplicateEvents": 1,
-    "repeatedCounters": 6767,
+    "repeatedCounters": 6772,
     "counterResets": 36,
     "initialUnattributedTokens": 0,
     "historicalInitialUnattributedTokens": 188336847,
-    "lastSnapshotInconsistentEvents": 1386,
-    "inconsistentLastWithRepeatedTotal": 1344,
+    "lastSnapshotInconsistentEvents": 1390,
+    "inconsistentLastWithRepeatedTotal": 1348,
     "unresolvedResetEvents": 0,
     "deltaMismatchEvents": 0,
     "invalidEvents": 0,
-    "futureEvents": 31,
-    "sourceFiles": 882,
-    "readFiles": 882,
+    "futureEvents": 23,
+    "sourceFiles": 890,
+    "readFiles": 890,
     "failedFiles": 0,
     "malformedTokenLines": 0,
     "invalidTokenEvents": 0,
-    "compressedFiles": 822,
+    "compressedFiles": 828,
     "completeWithinRetainedFiles": true
   },
   "days": [
-    {
-      "date": "2026-10-30",
-      "input": 155565271,
-      "cachedInput": 150630272,
-      "output": 371805,
-      "total": 155937076,
-      "observedEvents": 834,
-      "recorded": true
-    },
     {
       "date": "2026-10-31",
       "input": 647796772,
@@ -300,11 +291,20 @@
     },
     {
       "date": "2026-11-28",
-      "input": 1024254,
-      "cachedInput": 440704,
-      "output": 809,
-      "total": 1025063,
-      "observedEvents": 5,
+      "input": 147134806,
+      "cachedInput": 143184384,
+      "output": 195307,
+      "total": 147330113,
+      "observedEvents": 695,
+      "recorded": true
+    },
+    {
+      "date": "2026-11-29",
+      "input": 2382635,
+      "cachedInput": 1412992,
+      "output": 1952,
+      "total": 2384587,
+      "observedEvents": 9,
       "recorded": true
     }
   ]
