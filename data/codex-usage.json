@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Australia/Sydney",
-  "updatedAt": "2026-11-29T22:03:42.244Z",
+  "updatedAt": "2026-12-08T02:23:22.568Z",
   "source": {
     "label": "本机 Codex 会话记录",
     "includesCachedInput": true,
@@ -9,106 +9,34 @@
     "accountWide": false
   },
   "coverage": {
-    "from": "2026-11-01",
-    "to": "2026-11-30",
+    "from": "2026-11-09",
+    "to": "2026-12-08",
     "firstObservedEvent": "2026-08-30T23:13:32.200Z",
-    "lastObservedEvent": "2026-11-29T22:03:33.204Z",
+    "lastObservedEvent": "2026-12-08T02:23:21.338Z",
     "currentDayPartial": true,
     "scope": "本机保留的 Codex 活跃与归档会话；含子代理及缓存输入，不代表账号全量、账单或其他 AI 工具。",
     "method": "累计计数增量；相同累计值忽略；精确事件指纹去重；首条与重置仅计 last_token_usage。",
-    "tokenEvents": 131974,
+    "tokenEvents": 133638,
     "duplicateEvents": 1,
-    "repeatedCounters": 6773,
+    "repeatedCounters": 6826,
     "counterResets": 36,
     "initialUnattributedTokens": 0,
     "historicalInitialUnattributedTokens": 188336847,
-    "lastSnapshotInconsistentEvents": 1391,
-    "inconsistentLastWithRepeatedTotal": 1349,
+    "lastSnapshotInconsistentEvents": 1407,
+    "inconsistentLastWithRepeatedTotal": 1365,
     "unresolvedResetEvents": 0,
     "deltaMismatchEvents": 0,
     "invalidEvents": 0,
-    "futureEvents": 4,
-    "sourceFiles": 895,
-    "readFiles": 895,
+    "futureEvents": 13,
+    "sourceFiles": 912,
+    "readFiles": 912,
     "failedFiles": 0,
     "malformedTokenLines": 0,
     "invalidTokenEvents": 0,
-    "compressedFiles": 828,
+    "compressedFiles": 886,
     "completeWithinRetainedFiles": true
   },
   "days": [
-    {
-      "date": "2026-11-01",
-      "input": 131653505,
-      "cachedInput": 128358528,
-      "output": 246545,
-      "total": 131900050,
-      "observedEvents": 752,
-      "recorded": true
-    },
-    {
-      "date": "2026-11-02",
-      "input": 151680982,
-      "cachedInput": 147637760,
-      "output": 267966,
-      "total": 151948948,
-      "observedEvents": 720,
-      "recorded": true
-    },
-    {
-      "date": "2026-11-03",
-      "input": 105584507,
-      "cachedInput": 101640320,
-      "output": 136019,
-      "total": 105720526,
-      "observedEvents": 494,
-      "recorded": true
-    },
-    {
-      "date": "2026-11-04",
-      "input": 237630897,
-      "cachedInput": 232692224,
-      "output": 561667,
-      "total": 238192564,
-      "observedEvents": 1368,
-      "recorded": true
-    },
-    {
-      "date": "2026-11-05",
-      "input": 404792765,
-      "cachedInput": 395795072,
-      "output": 1003640,
-      "total": 405796405,
-      "observedEvents": 2359,
-      "recorded": true
-    },
-    {
-      "date": "2026-11-06",
-      "input": 758568564,
-      "cachedInput": 747827968,
-      "output": 1719781,
-      "total": 760288345,
-      "observedEvents": 3211,
-      "recorded": true
-    },
-    {
-      "date": "2026-11-07",
-      "input": 329467622,
-      "cachedInput": 320114944,
-      "output": 530109,
-      "total": 329997731,
-      "observedEvents": 1416,
-      "recorded": true
-    },
-    {
-      "date": "2026-11-08",
-      "input": 282368627,
-      "cachedInput": 277303680,
-      "output": 365174,
-      "total": 282733801,
-      "observedEvents": 1160,
-      "recorded": true
-    },
     {
       "date": "2026-11-09",
       "input": 264303435,
@@ -300,11 +228,83 @@
     },
     {
       "date": "2026-11-30",
-      "input": 239881,
-      "cachedInput": 13440,
-      "output": 104,
-      "total": 239985,
-      "observedEvents": 1,
+      "input": 128859699,
+      "cachedInput": 122877184,
+      "output": 175959,
+      "total": 129035658,
+      "observedEvents": 667,
+      "recorded": true
+    },
+    {
+      "date": "2026-12-01",
+      "input": 0,
+      "cachedInput": 0,
+      "output": 0,
+      "total": 0,
+      "observedEvents": 0,
+      "recorded": false
+    },
+    {
+      "date": "2026-12-02",
+      "input": 0,
+      "cachedInput": 0,
+      "output": 0,
+      "total": 0,
+      "observedEvents": 0,
+      "recorded": false
+    },
+    {
+      "date": "2026-12-03",
+      "input": 0,
+      "cachedInput": 0,
+      "output": 0,
+      "total": 0,
+      "observedEvents": 0,
+      "recorded": false
+    },
+    {
+      "date": "2026-12-04",
+      "input": 0,
+      "cachedInput": 0,
+      "output": 0,
+      "total": 0,
+      "observedEvents": 0,
+      "recorded": false
+    },
+    {
+      "date": "2026-12-05",
+      "input": 0,
+      "cachedInput": 0,
+      "output": 0,
+      "total": 0,
+      "observedEvents": 0,
+      "recorded": false
+    },
+    {
+      "date": "2026-12-06",
+      "input": 0,
+      "cachedInput": 0,
+      "output": 0,
+      "total": 0,
+      "observedEvents": 0,
+      "recorded": false
+    },
+    {
+      "date": "2026-12-07",
+      "input": 164810833,
+      "cachedInput": 158500480,
+      "output": 280445,
+      "total": 165091278,
+      "observedEvents": 933,
+      "recorded": true
+    },
+    {
+      "date": "2026-12-08",
+      "input": 524316,
+      "cachedInput": 250496,
+      "output": 500,
+      "total": 524816,
+      "observedEvents": 3,
       "recorded": true
     }
   ]
